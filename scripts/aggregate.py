@@ -10,7 +10,7 @@ SOURCES = {
     "re-3arabi":  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/builds/plugins.json",
     "cs-ar":      "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/plugins.json",
     "med1245":    "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/plugins.json",
-    "TestPlugins": "https://raw.githubusercontent.com/elhaoy8474-png/TestPlugins/acf022c3fb66430ae9c27458e0a837dd213c5a60/plugins-v4.json",
+    "TestPlugins": "https://raw.githubusercontent.com/elhaoy8474-png/TestPlugins/builds/plugins-v4.json",
 }
 FIELDS = ["internalName", "name", "version", "url", "fileHash", "fileSize",
           "apiVersion", "authors", "language", "tvTypes", "iconUrl",
