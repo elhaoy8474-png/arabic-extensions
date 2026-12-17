@@ -1,0 +1,9 @@
+{
+ "name": "عبدالرحمن - كل الإضافات",
+ "description": "تجميع كل الإضافات العربية من أربع مستودعات، نسخة واحدة لكل موقع",
+ "iconUrl": "https://raw.githubusercontent.com/elhaoy8474-png/arabic-extensions/main/icon.png",
+ "manifestVersion": 1,
+ "pluginLists": [
+  "https://raw.githubusercontent.com/elhaoy8474-png/arabic-extensions/main/plugins.json"
+ ]
+}
