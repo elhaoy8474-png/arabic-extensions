@@ -105,7 +105,8 @@
  },
  {
   "repo": "re-3arabi",
-  "internalName": "Cimatn"
+  "internalName": "Cimatn",
+  "status": 0
  },
  {
   "repo": "cs-ar",
@@ -201,7 +202,8 @@
  },
  {
   "repo": "re-3arabi",
-  "internalName": "Rate"
+  "internalName": "Rate",
+  "status": 0
  },
  {
   "repo": "re-3arabi",
