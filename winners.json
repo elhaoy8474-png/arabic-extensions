@@ -280,5 +280,761 @@
  {
   "repo": "TestPlugins",
   "internalName": "YouTube"
+ },
+ {
+  "repo": "cs-ar",
+  "internalName": "ShabakatyCinemana"
+ },
+ {
+  "repo": "cs-ar",
+  "internalName": "Egywatch"
+ },
+ {
+  "repo": "mehdi",
+  "internalName": "Animezid"
+ },
+ {
+  "repo": "mehdi",
+  "internalName": "ShoofLive"
+ },
+ {
+  "repo": "mehdi",
+  "internalName": "ShahiidAnime"
+ },
+ {
+  "repo": "mehdi",
+  "internalName": "Anime3rb"
+ },
+ {
+  "repo": "mehdi",
+  "internalName": "MySeed"
+ },
+ {
+  "repo": "mehdi",
+  "internalName": "CartoonAnime"
+ },
+ {
+  "repo": "mehdi",
+  "internalName": "Cimawbas"
+ },
+ {
+  "repo": "mehdi",
+  "internalName": "AnimeBlkom"
+ },
+ {
+  "repo": "mehdi",
+  "internalName": "CimaNow"
+ },
+ {
+  "repo": "mehdi",
+  "internalName": "TimeMovies"
+ },
+ {
+  "repo": "med1245",
+  "internalName": "Topcima"
+ },
+ {
+  "repo": "med1245",
+  "internalName": "FaselHDX"
+ },
+ {
+  "repo": "sagemoon",
+  "internalName": "HayyaShoot"
+ },
+ {
+  "repo": "sagemoon",
+  "internalName": "FiveTV"
+ },
+ {
+  "repo": "sagemoon",
+  "internalName": "Arabdrama"
+ },
+ {
+  "repo": "sagemoon",
+  "internalName": "Aradrama"
+ },
+ {
+  "repo": "sagemoon",
+  "internalName": "AsiaShow"
+ },
+ {
+  "repo": "sagemoon",
+  "internalName": "OurDrama"
+ },
+ {
+  "repo": "sagemoon",
+  "internalName": "Takkiadrama"
+ },
+ {
+  "repo": "megarepo",
+  "internalName": "MegaProvider"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "AriaOfSorrow"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "AvatarAirbender"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "Castlevania"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "Contra"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "DesertStrike"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "Doom"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "FlappyBird"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "Game2048"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "JackieChan"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "LittleMermaid"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "MedalOfHonor"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "MetalSlugAdvance"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "MinishCap"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "OnePiece"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "Pokemon"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "PrinceOfPersia"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "SeriousSam"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "SuperMario"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "TekkenAdvance"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "TombRaider"
+ },
+ {
+  "repo": "ayu",
+  "internalName": "Zelda"
+ },
+ {
+  "repo": "flummox",
+  "internalName": "BingeCloud"
+ },
+ {
+  "repo": "flummox",
+  "internalName": "Otakutsu"
+ },
+ {
+  "repo": "vietnamese",
+  "internalName": "SyncProvider"
+ },
+ {
+  "repo": "vietnamese",
+  "internalName": "MonPlayerProvider"
+ },
+ {
+  "repo": "vietnamese",
+  "internalName": "StremioProvider"
+ },
+ {
+  "repo": "vietnamese",
+  "internalName": "FshareProvider"
+ },
+ {
+  "repo": "vietnamese",
+  "internalName": "IPTVProvider"
+ },
+ {
+  "repo": "vietnamese",
+  "internalName": "ViStreamProvider"
+ },
+ {
+  "repo": "vietnamese",
+  "internalName": "XtreamIPTVProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "AniKoto"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "CineVoodProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "CricifyProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "DaddyLiveProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "LibriVoxAudiobook"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "LivXowProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "NTVProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "SKTechProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "SportzxProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "CineDozeProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "AnimeSuge"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "CastleTvProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "CineTvProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "ClownIPTVProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "DesiSerialsProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "DoFlixProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "EasyPlayProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "EinthusanProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "GoldenAudiobook"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "HDrezkaProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "JioTVPlusProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "M3UPlaylistPlayerProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "MLSBDProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "MovieBoxProviderIN"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "MovieLinkBDProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "MoviePlusProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "MoviezwapProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "PikashowProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "PlayFyProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "PlayZTVProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "PPVProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "RadioIndiaProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "Rtally"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "SonyLIVProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "StreamFlixProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "SubscriptionManager"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "TamilDhoolProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "Tamilian"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "TamilUltraProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "VegaMoviesProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "Watch32"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "XonProvider"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "CNC Verse Mobile"
+ },
+ {
+  "repo": "cnc",
+  "internalName": "CNC Verse"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "AniVortex"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Chikianimation"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Film4K"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Kartoons"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Latanime"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "ObejrzyjTo"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Reanime"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "TamilMV"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "ToonHub"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "ToonTales"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Topcartoons"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Topstreamfilm"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "ZDKSerials"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "AnimeDekhoProvider"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Fibwatch"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "OHLI24"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "XDMovies"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "AllMovieLandProvider"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Anichi"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Anikage"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Anilight"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Animeav1"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "AnimeCloud"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Animedubhindi"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Animekhor"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Animenosub"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "AnimePahe"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Animesalt"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "AnimeSubs"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Animexin"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "AniPm"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "AniSnatch"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Aniworld"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Anizone"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "BanglaPlex"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "ByeDPI"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Cinefreak"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Cinemacity"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Coflix"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Desicinemas"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Donghuastream"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "DoraBash"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "DudeFilms"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Fivemovierulz"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "FourKHDHub"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "GoldenAudiobooks"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Goojara"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Gotaku"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "HDhub4u"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Hdmovie2"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "HiAnime"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Hindmoviez"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "IdlixProvider"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "IPTVPlayer"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "IStreamFlare"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Jellyfin"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Kickassanime"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Kimera"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "KisskhProvider"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "LayarKacaProvider"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "MassTamilanProvider"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Megakino"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Microtv"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "MovieNestBD"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Movies4u"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "MoviesDrive"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Moviesmod"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "MultiMoviesProvider"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "OnePace"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "OneTouchTV"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Pencurimovie"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Pinoymoviepedia"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Piratexplay"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Pmsm"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "PublicSportsIPTV"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "QuickIPTV"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "RingZ"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "ShowBox"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "StreamBoost"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "StremioAddon"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "StremioX"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "SuperStream"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Toonstream"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "TorraStream"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "UHDmoviesProvider"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "VegaMovies"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Vistaar"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "WatchParty"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "YTS"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Zinkmovies"
+ },
+ {
+  "repo": "phisher",
+  "internalName": "Netcinez"
+ },
+ {
+  "repo": "csx",
+  "internalName": "Bollyflix"
+ },
+ {
+  "repo": "csx",
+  "internalName": "CineStream"
  }
 ]
