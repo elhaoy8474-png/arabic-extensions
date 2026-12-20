@@ -1235,10 +1235,10 @@
  {
   "internalName": "TukTukcima",
   "name": "Tuktukcima",
-  "version": 2,
+  "version": 3,
   "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/TukTukcima.cs3",
-  "fileHash": "sha256-c3269d7f149e53773adb026be70248cb9f88581f1eb9a7df8d670057e7bd1a31",
-  "fileSize": 42931,
+  "fileHash": "sha256-2ed068ac49c7f2c7d524f9732b151aaff2472caf9379d19ac2b61d47a2d845f6",
+  "fileSize": 43654,
   "apiVersion": 1,
   "authors": [
    "Abodabodd"
