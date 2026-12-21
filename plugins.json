@@ -581,7 +581,7 @@
   "name": "Cinema Box",
   "version": 2,
   "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/CinemaBox.cs3",
-  "fileSize": 28643,
+  "fileSize": 35501,
   "apiVersion": 1,
   "authors": [
    "mo7AmMeD64"
@@ -2650,10 +2650,10 @@
  {
   "internalName": "SportzxProvider",
   "name": "SportzxProvider",
-  "version": 34,
+  "version": 35,
   "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/SportzxProvider.cs3",
-  "fileHash": "sha256-933102587bd82b9a4cedc2f8ec4dda39db2cee39c762eb2cdc74786463918a0b",
-  "fileSize": 124548,
+  "fileHash": "sha256-0491ac9ab8d8e0e2dd2af458ce24ab648734d1b2fe1e95c4270e9c7fa14151f9",
+  "fileSize": 125077,
   "apiVersion": 1,
   "authors": [
    "NivinCNC"
@@ -3086,10 +3086,10 @@
  {
   "internalName": "PlayZTVProvider",
   "name": "PlayZTVProvider",
-  "version": 51,
+  "version": 52,
   "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PlayZTVProvider.cs3",
-  "fileHash": "sha256-f4c9a2804c3520d364d5d8a3926f9aa8f86329bf8cce3dc664f58521e2a1a819",
-  "fileSize": 120932,
+  "fileHash": "sha256-c0c54adcfc1b90671377acec89a155a01b4c314316479e00f60cf721f96a934f",
+  "fileSize": 121444,
   "apiVersion": 1,
   "authors": [
    "NivinCNC"
