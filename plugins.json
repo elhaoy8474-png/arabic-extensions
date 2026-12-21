@@ -2650,10 +2650,10 @@
  {
   "internalName": "SportzxProvider",
   "name": "SportzxProvider",
-  "version": 33,
+  "version": 34,
   "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/SportzxProvider.cs3",
-  "fileHash": "sha256-814950e65834e929d8d3eb66fa4c50223bbd9c3c786188a3ba934d4e185d6ab4",
-  "fileSize": 123794,
+  "fileHash": "sha256-933102587bd82b9a4cedc2f8ec4dda39db2cee39c762eb2cdc74786463918a0b",
+  "fileSize": 124548,
   "apiVersion": 1,
   "authors": [
    "NivinCNC"
@@ -3086,10 +3086,10 @@
  {
   "internalName": "PlayZTVProvider",
   "name": "PlayZTVProvider",
-  "version": 50,
+  "version": 51,
   "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PlayZTVProvider.cs3",
-  "fileHash": "sha256-d86ed58c984a19128a5d4e138b039b870ac4e1b760b3aa1b8499f1a0fe1eb10b",
-  "fileSize": 118938,
+  "fileHash": "sha256-f4c9a2804c3520d364d5d8a3926f9aa8f86329bf8cce3dc664f58521e2a1a819",
+  "fileSize": 120932,
   "apiVersion": 1,
   "authors": [
    "NivinCNC"
