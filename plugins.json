@@ -3533,10 +3533,10 @@
  {
   "internalName": "Reanime",
   "name": "Reanime",
-  "version": 6,
+  "version": 7,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Reanime.cs3",
-  "fileHash": "sha256-1c4ce6070d8b88da5b652508e2d9605d635914bbeb3cea652792380714a1f8cc",
-  "fileSize": 239315,
+  "fileHash": "sha256-44633de116dce829e846197dd92983246f29e19a879bd24aebd5985cebf8656a",
+  "fileSize": 301031,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3547,7 +3547,6 @@
    "Anime",
    "OVA"
   ],
-  "iconUrl": "https://reanime.to/favicon.ico",
   "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "status": 1
  },
@@ -3916,10 +3915,10 @@
  {
   "internalName": "Animekhor",
   "name": "Animekhor",
-  "version": 16,
+  "version": 17,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animekhor.cs3",
-  "fileHash": "sha256-da9aa395022795b668d45f9ee92c21fc3891897ca76b6172d53f4921e89ec44c",
-  "fileSize": 184198,
+  "fileHash": "sha256-34386a91e5250a3700aca13a95ad29c92f337909f023d6f312de3d21a3fea493",
+  "fileSize": 196790,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
