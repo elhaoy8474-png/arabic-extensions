@@ -3915,10 +3915,10 @@
  {
   "internalName": "Animekhor",
   "name": "Animekhor",
-  "version": 17,
+  "version": 18,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animekhor.cs3",
-  "fileHash": "sha256-34386a91e5250a3700aca13a95ad29c92f337909f023d6f312de3d21a3fea493",
-  "fileSize": 196790,
+  "fileHash": "sha256-ba0b8d5217e7cc82c523ff347ba47794f49589bf30b357ca12e67b567187d7a0",
+  "fileSize": 200428,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
