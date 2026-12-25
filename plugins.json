@@ -319,6 +319,28 @@
   "status": 1
  },
  {
+  "internalName": "ArabicToons",
+  "name": "ArabicToons",
+  "version": 1,
+  "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/ArabicToons-v1.cs3",
+  "fileHash": "sha256-ccf1d16c43000530d44d2af138586732cc48ca76561111e984c3d9f1d6cec7d8",
+  "fileSize": 24437,
+  "apiVersion": 1,
+  "authors": [
+   "Mehdi Marsaman"
+  ],
+  "language": "ar",
+  "tvTypes": [
+   "TvSeries",
+   "Anime",
+   "Movie"
+  ],
+  "iconUrl": "https://www.arabic-toons.com/images/logo.png",
+  "description": "Arabic cartoons, anime, series, and movies from arabic-toons.com",
+  "repositoryUrl": "https://github.com/med1245/cartoonyrepo",
+  "status": 1
+ },
+ {
   "internalName": "ArabSeed",
   "name": "عرب سيد",
   "version": 3,
@@ -423,6 +445,28 @@
   ],
   "iconUrl": "https://play-lh.googleusercontent.com/kuFOkLUbmgW0_XMmdMSFvHAvxpzOLbn2OrvYATSnCusFyNgQp76UAW5hyWfGA4Oqo2u8IjQujmNkbncMf0avNYw=w480-h960-rw",
   "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+  "status": 1
+ },
+ {
+  "internalName": "Cartoony",
+  "name": "Cartoony",
+  "version": 14,
+  "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/Cartoony-v14.cs3",
+  "fileHash": "sha256-f9687941a3c7e23c29af3c7a9ba485efb3edda82b018a60c57650bdc3353aaa9",
+  "fileSize": 42389,
+  "apiVersion": 1,
+  "authors": [
+   "Mehdi Marsaman"
+  ],
+  "language": "ar",
+  "tvTypes": [
+   "TvSeries",
+   "Anime",
+   "Movie"
+  ],
+  "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Korduene_Logo.png",
+  "description": "Arabic cartoons, anime, series, and movies from cartoony.net",
+  "repositoryUrl": "https://github.com/med1245/cartoonyrepo",
   "status": 1
  },
  {
@@ -537,7 +581,7 @@
   "name": "Cinema Box",
   "version": 2,
   "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/CinemaBox.cs3",
-  "fileSize": 35501,
+  "fileSize": 45638,
   "apiVersion": 1,
   "authors": [
    "mo7AmMeD64"
@@ -596,6 +640,28 @@
   "status": 1
  },
  {
+  "internalName": "ConanAraby",
+  "name": "ConanAraby",
+  "version": 1,
+  "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/ConanAraby-v1.cs3",
+  "fileHash": "sha256-0bf25651be65729d9a86cd169d35c3f914d37d9469bad69442b1aba8aabf66a1",
+  "fileSize": 20412,
+  "apiVersion": 1,
+  "authors": [
+   "Mehdi Marsaman"
+  ],
+  "language": "ar",
+  "tvTypes": [
+   "TvSeries",
+   "Anime",
+   "Movie"
+  ],
+  "iconUrl": "https://conanaraby.com/wp-content/uploads/2023/05/cropped-favicon-192x192.png",
+  "description": "كونان بالعربي - Detective Conan episodes and movies in Arabic from conanaraby.com",
+  "repositoryUrl": "https://github.com/med1245/cartoonyrepo",
+  "status": 1
+ },
+ {
   "internalName": "dima-toon",
   "name": "Dima toon",
   "version": 2,
@@ -633,6 +699,51 @@
   ],
   "iconUrl": "https://github.com/mehdigm4life/mehdigm-stream/raw/refs/heads/main/build/DramaWorld.png",
   "repositoryUrl": "https://github.com/mo7AmMeD64/cs-ar",
+  "status": 1
+ },
+ {
+  "internalName": "DriveM3UProvider",
+  "name": "DriveM3UProvider",
+  "version": 1,
+  "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/DriveM3UProvider-v1.cs3",
+  "fileHash": "sha256-9edc3c6d55971a6c40d544feedbf3fea45d14e8e5c18d6c8acfbc0a69bbd56ad",
+  "fileSize": 17193,
+  "apiVersion": 1,
+  "authors": [
+   "Mehdi Marsaman"
+  ],
+  "language": "ar",
+  "tvTypes": [
+   "Movie",
+   "TvSeries",
+   "Anime",
+   "Live"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/med1245/cartoonyrepo/master/CleanWatch/src/main/res/drawable/cleanwatch_icon.png",
+  "description": "Your personal CleanWatch library — Movies, TV Shows & Channels from GitHub M3U with Doodstream",
+  "repositoryUrl": "https://github.com/med1245/cartoonyrepo",
+  "status": 1
+ },
+ {
+  "internalName": "Egibest",
+  "name": "Egibest",
+  "version": 5,
+  "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/Egibest-v5.cs3",
+  "fileHash": "sha256-625a2f65afad54b1d1a97b701af2d1ddea759a4747a4825cbead1e881b4f3325",
+  "fileSize": 18391,
+  "apiVersion": 1,
+  "authors": [
+   "Mehdi Marsaman"
+  ],
+  "language": "ar",
+  "tvTypes": [
+   "Movie",
+   "TvSeries",
+   "Anime"
+  ],
+  "iconUrl": "https://egibest.org/wp-content/uploads/2026/02/egybest_logo2-2.png",
+  "description": "Movies, series and anime from egibest.org",
+  "repositoryUrl": "https://github.com/med1245/cartoonyrepo",
   "status": 1
  },
  {
@@ -911,6 +1022,49 @@
   "status": 1
  },
  {
+  "internalName": "PGMED",
+  "name": "PGMED",
+  "version": 11,
+  "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/PGMED-v11.cs3",
+  "fileHash": "sha256-67ff83df92d08fbf0621452f08caade18d7ade7c3b91dfefde519a5aac73ae56",
+  "fileSize": 27885,
+  "apiVersion": 1,
+  "authors": [
+   "Mehdi Marsaman"
+  ],
+  "language": "ar",
+  "tvTypes": [
+   "Movie",
+   "TvSeries"
+  ],
+  "iconUrl": "https://drive.google.com/thumbnail?id=1fhT2IeDtKH-Q7DETP2k_sQtHAXybOFFG&sz=s1000",
+  "description": "PGMED — Your personal video library hosted on Google Drive",
+  "repositoryUrl": "https://github.com/med1245/cartoonyrepo",
+  "status": 1
+ },
+ {
+  "internalName": "QFilm",
+  "name": "QFilm",
+  "version": 16,
+  "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/QFilm-v16.cs3",
+  "fileHash": "sha256-237845db8deaa7fffc6e6f6e3998de76169387df8b2f658f672fffb9a3a386a6",
+  "fileSize": 17727,
+  "apiVersion": 1,
+  "authors": [
+   "Mehdi Marsaman"
+  ],
+  "language": "ar",
+  "tvTypes": [
+   "Movie",
+   "TvSeries",
+   "Anime"
+  ],
+  "iconUrl": "https://www.google.com/s2/favicons?domain=a.qfilm.tv&sz=%size%",
+  "description": "كيو فيلم - أفلام ومسلسلات من a.qfilm.tv",
+  "repositoryUrl": "https://github.com/med1245/cartoonyrepo",
+  "status": 1
+ },
+ {
   "internalName": "Rate",
   "name": ".Extension Rating تقييم الاضافات",
   "version": 2,
@@ -951,6 +1105,28 @@
   "iconUrl": "https://fullmatchshows.com/wp-content/uploads/2024/04/LOGOSASO.png",
   "description": "",
   "repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+  "status": 1
+ },
+ {
+  "internalName": "Shahid4u",
+  "name": "Shahid4u",
+  "version": 11,
+  "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/Shahid4u-v11.cs3",
+  "fileHash": "sha256-6c2598adb04380298265fa011eeb0d8183099bf2b091ddadd78669ef875d127b",
+  "fileSize": 52186,
+  "apiVersion": 1,
+  "authors": [
+   "Mehdi Marsaman"
+  ],
+  "language": "ar",
+  "tvTypes": [
+   "Movie",
+   "TvSeries",
+   "Anime"
+  ],
+  "iconUrl": "https://www.google.com/s2/favicons?domain=shaheid4u.name&sz=%size%",
+  "description": "شاهد فور يو - مسلسلات وأفلام من shaheid4u.name",
+  "repositoryUrl": "https://github.com/med1245/cartoonyrepo",
   "status": 1
  },
  {
@@ -1568,6 +1744,51 @@
   "iconUrl": "https://github.com/mehdigm4life/mehdigm-stream/raw/refs/heads/main/build/TimeMovies.png",
   "description": "تايم موفيز (TimeMovies) — التطبيق الرسمي (v4.7 + DoomPlayer): مشاهدة وتحميل الأفلام والمسلسلات والأنمي بجودات متعددة مع الترجمة العربية المدمجة.",
   "repositoryUrl": "https://github.com/mehdigm4life/mehdigm-stream",
+  "status": 1
+ },
+ {
+  "internalName": "Topcima",
+  "name": "Topcima",
+  "version": 3,
+  "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/Topcima-v3.cs3",
+  "fileHash": "sha256-bcddeff5f8ac6c25e79c143bc0d56702206d6e7a4db25a7b672b65aaa179afd6",
+  "fileSize": 45928,
+  "apiVersion": 1,
+  "authors": [
+   "Mehdi Marsaman"
+  ],
+  "language": "ar",
+  "tvTypes": [
+   "Movie",
+   "TvSeries",
+   "Anime"
+  ],
+  "iconUrl": "https://web.topcinema.io/wp-content/uploads/2023/05/cropped-icon-32x32.png",
+  "description": "Movies and series from web.topcinema.io (Topcima)",
+  "repositoryUrl": "https://github.com/med1245/cartoonyrepo",
+  "status": 1
+ },
+ {
+  "internalName": "FaselHDX",
+  "name": "FaselHDX",
+  "version": 38,
+  "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/FaselHDX-v38.cs3",
+  "fileHash": "sha256-55474ec6269b5c16ef47edb34d417efe21b2688d6e829d6f8bbeec0f05be0433",
+  "fileSize": 34661,
+  "apiVersion": 1,
+  "authors": [
+   "Mehdi Marsaman"
+  ],
+  "language": "ar",
+  "tvTypes": [
+   "TvSeries",
+   "Movie",
+   "Anime",
+   "AsianDrama"
+  ],
+  "iconUrl": "https://www.google.com/s2/favicons?domain=faselhd.cc&sz=%size%",
+  "description": "Arabic movies, series, anime and dramas from FaselHD (faselhd.cc)",
+  "repositoryUrl": "https://github.com/med1245/cartoonyrepo",
   "status": 1
  },
  {
