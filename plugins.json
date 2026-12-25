@@ -581,7 +581,7 @@
   "name": "Cinema Box",
   "version": 2,
   "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/CinemaBox.cs3",
-  "fileSize": 45638,
+  "fileSize": 52027,
   "apiVersion": 1,
   "authors": [
    "mo7AmMeD64"
@@ -3402,10 +3402,10 @@
  {
   "internalName": "AniVortex",
   "name": "AniVortex",
-  "version": 20,
+  "version": 22,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniVortex.cs3",
-  "fileHash": "sha256-02fea79e873bd5701f5cd201d3ae8f18247f7560439162bc68b960509c9ecb7f",
-  "fileSize": 336910,
+  "fileHash": "sha256-5e3b2681ad65a9403217507a135fdfd3eb64c4001f69fcbb23fa94b7fd9a2b57",
+  "fileSize": 339883,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3428,8 +3428,8 @@
   "name": "Chikianimation",
   "version": 7,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Chikianimation.cs3",
-  "fileHash": "sha256-2f12edd961ee2f0dd79d0a18ec427a0e84d1b8401a6773fdc68282e246098eef",
-  "fileSize": 217379,
+  "fileHash": "sha256-36f29949a609f98775def70ac825877a89a4639a15401fad1faeff373c81ef94",
+  "fileSize": 218250,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3447,10 +3447,10 @@
  {
   "internalName": "Film4K",
   "name": "Film4K",
-  "version": 23,
+  "version": 25,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Film4K.cs3",
-  "fileHash": "sha256-97a9a5462f2ddb6431909ab5ec3e7abe5591a482361fce0ad3ae5587b011470e",
-  "fileSize": 340332,
+  "fileHash": "sha256-c9b738d955dbeb3f0e3768264f39127b2c25e6f519d568d0d0a7e7537528d73a",
+  "fileSize": 341176,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3470,8 +3470,8 @@
   "name": "Kartoons",
   "version": 19,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kartoons.cs3",
-  "fileHash": "sha256-cbe0e33f9a73f4b2fb9077a20adddcd6158010adbdd97ef539be82e47e0bfabb",
-  "fileSize": 296496,
+  "fileHash": "sha256-be2eac31ad8667c106343b46adda3f0b8f04149fa97d52aee7a197e979878918",
+  "fileSize": 297334,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3492,8 +3492,8 @@
   "name": "Latanime",
   "version": 6,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Latanime.cs3",
-  "fileHash": "sha256-cb178720a86ac1379875ca9f00d7086c9372c317717abe06ac3c70ebbb4b30f2",
-  "fileSize": 177312,
+  "fileHash": "sha256-fb688ccbccdb3f5af31ffcfd3667ac2926aed702fea68c71cf5fe9f3e38d31ba",
+  "fileSize": 178198,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3514,8 +3514,8 @@
   "name": "ObejrzyjTo",
   "version": 4,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ObejrzyjTo.cs3",
-  "fileHash": "sha256-04808827e52e83f13f1e5c79cff39e2308f7ceaf69a1ae608394594e5be9baa8",
-  "fileSize": 272367,
+  "fileHash": "sha256-bc3948cbd72134a2642ce2a2a519575bad7415888989e0248aad0098053471fa",
+  "fileSize": 273056,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3535,8 +3535,8 @@
   "name": "Reanime",
   "version": 7,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Reanime.cs3",
-  "fileHash": "sha256-44633de116dce829e846197dd92983246f29e19a879bd24aebd5985cebf8656a",
-  "fileSize": 301031,
+  "fileHash": "sha256-1034243de10c07153865daad8ba94d5e0280796d272ad1ef98d841d961263998",
+  "fileSize": 302017,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3553,10 +3553,10 @@
  {
   "internalName": "TamilMV",
   "name": "TamilMV",
-  "version": 7,
+  "version": 9,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TamilMV.cs3",
-  "fileHash": "sha256-b6eae1efedb9a5dc279be6d0f3785ba41e8ebc7ce88b415c109eeb5601955f6a",
-  "fileSize": 291252,
+  "fileHash": "sha256-5355752fa9643b8c2f2e06203a7e5aa1b7f4da82083f260b65150ab6096ba8a7",
+  "fileSize": 292191,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3575,8 +3575,8 @@
   "name": "ToonHub",
   "version": 13,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonHub.cs3",
-  "fileHash": "sha256-bf389f6179e20a9dbbed706c29d6b8d65acc55dcc43c454514c6ab570e8d5ed5",
-  "fileSize": 187375,
+  "fileHash": "sha256-f75925c2e358484824a5165d13d850ffa7495c098ce43f7422940ffa2fe0ca3e",
+  "fileSize": 188150,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3597,8 +3597,8 @@
   "name": "ToonTales",
   "version": 6,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonTales.cs3",
-  "fileHash": "sha256-741acaed4690cb5006175bceae5a40af46c2b95d147ed18e7d662a86ac9b1f3e",
-  "fileSize": 174023,
+  "fileHash": "sha256-7358cf517b283f4246399decf79afcf815d37bc3b48063cbd276ff80abbc359e",
+  "fileSize": 175014,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3617,8 +3617,8 @@
   "name": "Topcartoons",
   "version": 6,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Topcartoons.cs3",
-  "fileHash": "sha256-7bd6aefbeeee973e8e347926ae9c732683e20dc3e0714972edd585470ed718f8",
-  "fileSize": 174067,
+  "fileHash": "sha256-2310bf3265e6909a5d37fae5e98b02fbb36425fdc5282adb7bf509308689beda",
+  "fileSize": 174995,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3637,8 +3637,8 @@
   "name": "Topstreamfilm",
   "version": 10,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Topstreamfilm.cs3",
-  "fileHash": "sha256-ff4bc4f3eb992e1aed9bc21a0229b84b52bfc5c7114e3c8734b9f8571fda99e1",
-  "fileSize": 180264,
+  "fileHash": "sha256-751c56594d798fb04fff8a466e594cd0eb424b7271556ad5ce66ba4bec8e272d",
+  "fileSize": 181220,
   "apiVersion": 1,
   "authors": [
    "Phisher"
@@ -3658,8 +3658,8 @@
   "name": "ZDKSerials",
   "version": 3,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ZDKSerials.cs3",
-  "fileHash": "sha256-7fab95c9a3b90979f681c51ef6d2e13adce42989e22bfafd2a4eaf90d018f046",
-  "fileSize": 184055,
+  "fileHash": "sha256-bfd5871f3aea67dbbefff6176353145f27f4d0d120c86a5aa4db78aac160e775",
+  "fileSize": 184878,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3677,8 +3677,8 @@
   "name": "AnimeDekhoProvider",
   "version": 78,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeDekhoProvider.cs3",
-  "fileHash": "sha256-e15f7d2c2727944bde121a4b141b61f6c008916a21152f591fed45a003f1916d",
-  "fileSize": 334042,
+  "fileHash": "sha256-3ac8ae205811d3328e76619104cf23d2e73ffa0d1e9479718d46595fb5204912",
+  "fileSize": 335078,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3699,8 +3699,8 @@
   "name": "Fibwatch",
   "version": 20,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fibwatch.cs3",
-  "fileHash": "sha256-6e5ff1412d88565387869bc80c3c7d4c9d5d7dbcdfe86a507a0b07edd376ecf2",
-  "fileSize": 215753,
+  "fileHash": "sha256-89927dac25bb1b79af6e62d6b27df4f0de0f3207e5a7042768e1ac5a439c5280",
+  "fileSize": 216644,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3719,8 +3719,8 @@
   "name": "OHLI24",
   "version": 8,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OHLI24.cs3",
-  "fileHash": "sha256-856714ac994ecbe64ea4288dea684dd52a601f7af025fdaa91202cc58fe33fa0",
-  "fileSize": 181465,
+  "fileHash": "sha256-f81a9087ad6aa722f02369a5c0e1f3bf0fd53739923e98502380417fbd7b6d7e",
+  "fileSize": 182280,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3739,10 +3739,10 @@
  {
   "internalName": "XDMovies",
   "name": "XDMovies",
-  "version": 41,
+  "version": 43,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/XDMovies.cs3",
-  "fileHash": "sha256-060710d64f8389f01b9ceda339a72883399652d2fef4d51c60e8cf16881fcb09",
-  "fileSize": 353033,
+  "fileHash": "sha256-9493edff0819aec10a1286446bac633130cfb6fc83ca26897cb57deb9d55cbd0",
+  "fileSize": 358516,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3764,10 +3764,10 @@
  {
   "internalName": "AllMovieLandProvider",
   "name": "AllMovieLandProvider",
-  "version": 29,
+  "version": 31,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
-  "fileHash": "sha256-51581857e7c29440c76d6333bb5a83e2c7b96eabec48fb205b07c03c8c6bfbcb",
-  "fileSize": 218749,
+  "fileHash": "sha256-eeca6df3ef7161a5524bc5f1f005988e93347da571422d79529f2890cd3beb85",
+  "fileSize": 223550,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3788,8 +3788,8 @@
   "name": "Anichi",
   "version": 37,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anichi.cs3",
-  "fileHash": "sha256-ed4d41b232d8567a7a5855509c3a1a72872bbe9f0070696a4e18ff3a47af24e9",
-  "fileSize": 361455,
+  "fileHash": "sha256-36419893891ecee7f19606c3db444d1f9b4cf622169917b378c8c576f598bb9e",
+  "fileSize": 362270,
   "apiVersion": 1,
   "authors": [
    "Hexated,Phisher98"
@@ -3810,8 +3810,8 @@
   "name": "Anikage",
   "version": 9,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anikage.cs3",
-  "fileHash": "sha256-1b1b161db653b1fb72cef902a97ea6ec175cf515b589ea287943abee3c1fd582",
-  "fileSize": 193648,
+  "fileHash": "sha256-ec197bdb27098680f6c8185747e3337df8c7dbf4459cd9a8b17f76722daddbdf",
+  "fileSize": 194514,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3831,8 +3831,8 @@
   "name": "Anilight",
   "version": 6,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anilight.cs3",
-  "fileHash": "sha256-156d8e1bd47746904861e8cc86166a317ce4aa1b8d52baa8fc0e852f57a1540e",
-  "fileSize": 227168,
+  "fileHash": "sha256-c608c2cbfd727a0121ef17eaf64140da8a616fd42133e3574a244e1da155d93e",
+  "fileSize": 228106,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3851,10 +3851,10 @@
  {
   "internalName": "Animeav1",
   "name": "Animeav1",
-  "version": 13,
+  "version": 15,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animeav1.cs3",
-  "fileHash": "sha256-995ecb30ee659c93ec3f4af2b9943fe59e75175660109b79bab747f9632e41d6",
-  "fileSize": 247090,
+  "fileHash": "sha256-0b6ac07222f9632f41a3da3f630c66a564e42d3417bcdaeddc8ea3dced2119de",
+  "fileSize": 250303,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3875,8 +3875,8 @@
   "name": "AnimeCloud",
   "version": 12,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeCloud.cs3",
-  "fileHash": "sha256-efbc20e73bacbddfce6b6a47e8a272f193a4ef248c37d30a390de961c1be60f2",
-  "fileSize": 198601,
+  "fileHash": "sha256-4eb5cbf7f85c13bf38177029cd8024851b28643f23b32b609858bb56c398581c",
+  "fileSize": 199477,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3895,8 +3895,8 @@
   "name": "Animedubhindi",
   "version": 13,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animedubhindi.cs3",
-  "fileHash": "sha256-da353886b0fc842c37ab2f4c92895863f15325d1a723f0cd71bc236d24cba9a6",
-  "fileSize": 239288,
+  "fileHash": "sha256-5a4e6c8d0f4eb8513a30362405c428644432c141013369661fc10c536ff9f2a9",
+  "fileSize": 240184,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3917,8 +3917,8 @@
   "name": "Animekhor",
   "version": 18,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animekhor.cs3",
-  "fileHash": "sha256-ba0b8d5217e7cc82c523ff347ba47794f49589bf30b357ca12e67b567187d7a0",
-  "fileSize": 200428,
+  "fileHash": "sha256-660b31bf2bef7ae7e722c26d9d8aa812bd0eaef3d8797c993177af67eb11e4c1",
+  "fileSize": 201366,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3938,8 +3938,8 @@
   "name": "Animenosub",
   "version": 16,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
-  "fileHash": "sha256-9d8bcd1ff8e7b9be540c02b2b1ce67c75e56e3d5f1b301d1bb3c8b4dc1a30ab2",
-  "fileSize": 221814,
+  "fileHash": "sha256-01f471201e4c6f541ce97e9a502a603ba31ce1c4df322e49570d6ba77c36910a",
+  "fileSize": 222679,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3960,8 +3960,8 @@
   "name": "AnimePahe",
   "version": 66,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimePahe.cs3",
-  "fileHash": "sha256-ed3581d4c443b8af4e6078bd3081df547cff1641f461bea5015826adfb263a56",
-  "fileSize": 355108,
+  "fileHash": "sha256-f1ba817e3f344257fb3930c67f71849c1b823ff55a8e7753ecfe971ff4d91cf7",
+  "fileSize": 355834,
   "apiVersion": 1,
   "authors": [
    "Cloudburst,Lorem Ipsum,Phisher98"
@@ -3982,8 +3982,8 @@
   "name": "Animesalt",
   "version": 19,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animesalt.cs3",
-  "fileHash": "sha256-476e5fa32d12a10b8d621844188b9cabc03c3513a6ca4dbb967ff4d17a3258ad",
-  "fileSize": 209259,
+  "fileHash": "sha256-112d9166063fad5956fcd2d8e5f858e550ea3b9a2fa5c14c4ec8ee86d795b4b7",
+  "fileSize": 210071,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4004,8 +4004,8 @@
   "name": "AnimeSubs",
   "version": 4,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeSubs.cs3",
-  "fileHash": "sha256-3c3c87a76716171fc6cc2279713f737360b056d72494b50e0050200276e463e6",
-  "fileSize": 363442,
+  "fileHash": "sha256-2a5f8563e9b7d262d0c7c36bd7c6ec8c213dfb9a0fb774eb7848494bd48d0ecb",
+  "fileSize": 364419,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4028,8 +4028,8 @@
   "name": "Animexin",
   "version": 31,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animexin.cs3",
-  "fileHash": "sha256-268dbb015188c529ccaf7cdf47ba5a0fb8716974130bd074fc06f141e65626a2",
-  "fileSize": 251255,
+  "fileHash": "sha256-eef731c417b6d6a544dc0ca90d4fdbc93998f3c463152b1eb40e9f4d0d1a8dbf",
+  "fileSize": 252178,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4050,8 +4050,8 @@
   "name": "AniPm",
   "version": 6,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniPm.cs3",
-  "fileHash": "sha256-2d909220c32c1afaa1e7f73d358ae2cb3c166f49e447e76af69132aa3ad9a37c",
-  "fileSize": 240404,
+  "fileHash": "sha256-bd3ba9cbd45fc572f37712de708debed40b07fa32b6f21a0ed9d15aebc31c23b",
+  "fileSize": 241155,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4072,8 +4072,8 @@
   "name": "AniSnatch",
   "version": 3,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniSnatch.cs3",
-  "fileHash": "sha256-770bb3f832b7fa66357b87b87e01491c71fef207fb65b83a665b53caccc2e409",
-  "fileSize": 255283,
+  "fileHash": "sha256-35a6acf2d8f256e870dc927c5e77420ea1ed24df8c4185a4a7282ce63915b8bd",
+  "fileSize": 256138,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4092,10 +4092,10 @@
  {
   "internalName": "Aniworld",
   "name": "Aniworld",
-  "version": 30,
+  "version": 31,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Aniworld.cs3",
-  "fileHash": "sha256-1040dbe5311769e909fd1d2e44e4ba0689ee736ec8b1a9f02c8cf189be452245",
-  "fileSize": 332489,
+  "fileHash": "sha256-1fce57ffc9b6b191a355bc6d06d30e75a4e4539a9ea1fbfc77d5bf1468e9783a",
+  "fileSize": 350964,
   "apiVersion": 1,
   "authors": [
    "Phisher98,Hexated"
@@ -4116,8 +4116,8 @@
   "name": "Anizone",
   "version": 18,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Anizone.cs3",
-  "fileHash": "sha256-1cfd45facfd2bad9fdf34bd928b8b38a2d378e4f73c5b10f96b3d1b181fab732",
-  "fileSize": 244921,
+  "fileHash": "sha256-b17d3cc1765528f61ec3233fda4c037b91aa4e5a539a4ff5e5455e1a14fd1d60",
+  "fileSize": 245838,
   "apiVersion": 1,
   "authors": [
    "ycngmn"
@@ -4136,8 +4136,8 @@
   "name": "BanglaPlex",
   "version": 12,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/BanglaPlex.cs3",
-  "fileHash": "sha256-bce3b381867f14a6a286ae13187043886322e687d3e6198df7fed59587799004",
-  "fileSize": 188731,
+  "fileHash": "sha256-3b8457bf86b40fd940a091f3adb2f19ddeb3c7444663746ab08c6c8860d6ee02",
+  "fileSize": 189504,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4157,8 +4157,8 @@
   "name": "ByeDPI",
   "version": 6,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ByeDPI.cs3",
-  "fileHash": "sha256-67bfe127ba51acdb25c181a510b7dd47676af80a69dc407e975e2abbf7b2b7d8",
-  "fileSize": 249398,
+  "fileHash": "sha256-e3d46c09e8075588195f01a266e89b0df204472b4fb68072dd6ca459a641569d",
+  "fileSize": 250399,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4173,10 +4173,10 @@
  {
   "internalName": "Cinefreak",
   "name": "Cinefreak",
-  "version": 43,
+  "version": 45,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinefreak.cs3",
-  "fileHash": "sha256-43087c4c3e5d1d65e0fa3f19a081ea63397a6fc873de96e3561f7e3366893f21",
-  "fileSize": 421636,
+  "fileHash": "sha256-76ccc73863c7f74ce1af9bf6ab4211d1ad03ce430c4ce6d9678e32ef3691498f",
+  "fileSize": 427340,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4195,10 +4195,10 @@
  {
   "internalName": "Cinemacity",
   "name": "Cinemacity",
-  "version": 38,
+  "version": 40,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinemacity.cs3",
-  "fileHash": "sha256-58eb191a84e26ce92a026715e3990b96eaa29c23164dbe2654a98c374663feba",
-  "fileSize": 302129,
+  "fileHash": "sha256-4aaa5e4e26d2fc9ef33bbe2bb5d57338bdeeb4aa430d65efd9bf35b1e210c821",
+  "fileSize": 303056,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4216,10 +4216,10 @@
  {
   "internalName": "Coflix",
   "name": "Coflix",
-  "version": 23,
+  "version": 25,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Coflix.cs3",
-  "fileHash": "sha256-3d11358561cefc25a7f326ae8b33859e2e6c991304c29f7516c712293b0ff60f",
-  "fileSize": 207640,
+  "fileHash": "sha256-07b4c1988ad16e497bff343c0109387dd2de0ca35970115d6879e77a444cec62",
+  "fileSize": 211113,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4239,8 +4239,8 @@
   "name": "Desicinemas",
   "version": 21,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Desicinemas.cs3",
-  "fileHash": "sha256-0c436d91dc93e080b39e04ef548906a4ba4269991d43c79e869313adee5b5024",
-  "fileSize": 204767,
+  "fileHash": "sha256-70d527f836579e06f274a02238c89ba94f917d47b02cca34f22ec9c08f627460",
+  "fileSize": 205691,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4260,8 +4260,8 @@
   "name": "Donghuastream",
   "version": 25,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Donghuastream.cs3",
-  "fileHash": "sha256-101d0e43bc833351038285f9ef5968b5487bab8ca4817ee7cd6b733b18b28e78",
-  "fileSize": 196989,
+  "fileHash": "sha256-0acfb03e4861ce3dd1a97aa500ca574f932c0b3290a8f1207e1e590b1ded0ff8",
+  "fileSize": 197853,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4280,8 +4280,8 @@
   "name": "DoraBash",
   "version": 25,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DoraBash.cs3",
-  "fileHash": "sha256-ecdd6ad5cf7e4ecb4769432bada85f2cd2e86e64d23f4dce2c043e78e59d4466",
-  "fileSize": 297291,
+  "fileHash": "sha256-fa1cfaed88ff2d68e0ea5599c4169222cae71c814a01e39b12b089edf81fde85",
+  "fileSize": 298272,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4302,8 +4302,8 @@
   "name": "DudeFilms",
   "version": 21,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DudeFilms.cs3",
-  "fileHash": "sha256-b8d13b109c92b27235fafa1ba2b8994b22173d52b077832f49ca97e4f4cac1b6",
-  "fileSize": 258088,
+  "fileHash": "sha256-d5d8d1c487841b89b68aebbb7547f199ddc1e4d99a72c4f228c19d9dafddaf35",
+  "fileSize": 258946,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4321,10 +4321,10 @@
  {
   "internalName": "Fivemovierulz",
   "name": "Fivemovierulz",
-  "version": 18,
+  "version": 20,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Fivemovierulz.cs3",
-  "fileHash": "sha256-3857744e46a9a951418f898abd8b5092cb892882d33c51e6741fd100216adae2",
-  "fileSize": 199512,
+  "fileHash": "sha256-f4ce5173f42c193f2575d2fe79f7239354a6b5cde91be9afbdad8bfdc2ced85d",
+  "fileSize": 202396,
   "apiVersion": 1,
   "authors": [
    "darkdemon",
@@ -4343,10 +4343,10 @@
  {
   "internalName": "FourKHDHub",
   "name": "FourKHDHub",
-  "version": 50,
+  "version": 52,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
-  "fileHash": "sha256-78904224853eabbf03fdbc9264f9ea2530399d59f27bb5882433457c485b2347",
-  "fileSize": 254703,
+  "fileHash": "sha256-293573dc466624fbd77cc6d2f85b834859621b3184d4062cd8871ee361ec3559",
+  "fileSize": 263802,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4366,8 +4366,8 @@
   "name": "GoldenAudiobooks",
   "version": 2,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/GoldenAudiobooks.cs3",
-  "fileHash": "sha256-0c3318582a0f7cec520e4c8b283c77f8e9f277824c13db54d0109229011310e4",
-  "fileSize": 177542,
+  "fileHash": "sha256-59779caf4826d6ecd2b2657bc393c3b26b00ef597e20115abec517821a5c5d8f",
+  "fileSize": 178399,
   "apiVersion": 1,
   "authors": [
    "phisher98",
@@ -4387,8 +4387,8 @@
   "name": "Goojara",
   "version": 9,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Goojara.cs3",
-  "fileHash": "sha256-2f788ed4101c917934ab089fbe44843fc019ee0ac41c8a4bdef79b0962a1dfe4",
-  "fileSize": 203596,
+  "fileHash": "sha256-edefb617d3de8515ef80c1396183796c45556838669be6bcd234df1fa322d9a4",
+  "fileSize": 204498,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4408,8 +4408,8 @@
   "name": "Gotaku",
   "version": 4,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Gotaku.cs3",
-  "fileHash": "sha256-fe90926dce97b620760bdfbb0f50fc4421318b1f1e27f8c04250369e4d634b41",
-  "fileSize": 262907,
+  "fileHash": "sha256-6022dc2bdb8e8986aa29291d36cd74329a8dd8445cb8028bea9eb70a183ef90f",
+  "fileSize": 263808,
   "apiVersion": 1,
   "authors": [
    "phisher98"
@@ -4428,10 +4428,10 @@
  {
   "internalName": "HDhub4u",
   "name": "HDhub4u",
-  "version": 65,
+  "version": 68,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HDhub4u.cs3",
-  "fileHash": "sha256-9c862c423d82829fd32a73a308a16b69e44406ad7bc097299d6966b66304b6a0",
-  "fileSize": 271031,
+  "fileHash": "sha256-f903ace54f7494d6889f1d4581071aba5c94c7c5f349b7e5efead7ad075338f4",
+  "fileSize": 279384,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4451,8 +4451,8 @@
   "name": "Hdmovie2",
   "version": 13,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Hdmovie2.cs3",
-  "fileHash": "sha256-05d0ebc09d51bdc8ecc074349392ad75e1c91cb1e14f66452f5d8c13fcef7a1b",
-  "fileSize": 260254,
+  "fileHash": "sha256-c8615cd1cd25a6298d93396f413337e6ed7568c4be974e660ee819089708e97c",
+  "fileSize": 261121,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4472,8 +4472,8 @@
   "name": "HiAnime",
   "version": 5,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HiAnime.cs3",
-  "fileHash": "sha256-53f7bb68b8983202473a7e2ee145416da36c00f074151f188befd303899d959b",
-  "fileSize": 218915,
+  "fileHash": "sha256-42ce2438fc77bedd3031ca7f1b37eb53f00a2b6b1c37e7b84e608e71a3aee485",
+  "fileSize": 219753,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4490,10 +4490,10 @@
  {
   "internalName": "Hindmoviez",
   "name": "Hindmoviez",
-  "version": 24,
+  "version": 26,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Hindmoviez.cs3",
-  "fileHash": "sha256-f33bd7bfd5db55c33151c42192049ccf2adcf360c219e852982fdf913c4e72ca",
-  "fileSize": 225277,
+  "fileHash": "sha256-e415420716473bb9334c593171931b9c0be49764d69f78a3e7360eb0b12cba2c",
+  "fileSize": 230976,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4511,10 +4511,10 @@
  {
   "internalName": "IdlixProvider",
   "name": "IdlixProvider",
-  "version": 30,
+  "version": 31,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IdlixProvider.cs3",
-  "fileHash": "sha256-a4609bb9512a210e974c50ef18758377bb6975c5ea36e48308c353413dbadf0d",
-  "fileSize": 321362,
+  "fileHash": "sha256-6494a17055f09b7c540eba890e1c3cb2651ed1e28c17e1f42ae1193a027b3327",
+  "fileSize": 322293,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4535,8 +4535,8 @@
   "name": "IPTVPlayer",
   "version": 11,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IPTVPlayer.cs3",
-  "fileHash": "sha256-5b3ea0a3dc3cfc7007e57fb2efc12075f5fe0355e66f921be2347ebd44fff638",
-  "fileSize": 181261,
+  "fileHash": "sha256-489bd989b7b31debeffbadcf102578d1e3af7b4825c3f1d18b2c7f87a610be97",
+  "fileSize": 182132,
   "apiVersion": 1,
   "authors": [
    "Phisher98,Adippe"
@@ -4555,8 +4555,8 @@
   "name": "IStreamFlare",
   "version": 14,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IStreamFlare.cs3",
-  "fileHash": "sha256-dbe5f838023bc9ae766baea87e18238b079ded94e068ccc61f16608d2fc2aeef",
-  "fileSize": 338304,
+  "fileHash": "sha256-fae3d9fa88ce61712c38e689dccd3336deaec055d412e417aaaa8fe09ba497a3",
+  "fileSize": 339149,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4580,8 +4580,8 @@
   "name": "Jellyfin",
   "version": 12,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Jellyfin.cs3",
-  "fileHash": "sha256-fd66da3ca36062d6bb6d7035b49d52667288eccdb90a989af3843744345a4e9f",
-  "fileSize": 288658,
+  "fileHash": "sha256-e6dbf2750ecc37322fb9de4e2c97aef69ddef23de3c37bea36ef250f5d696c03",
+  "fileSize": 289577,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4603,8 +4603,8 @@
   "name": "Kickassanime",
   "version": 31,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kickassanime.cs3",
-  "fileHash": "sha256-87b9e135b6e7389b91db7d06f94d4affcc145baa5ce18706bca47b3eaa65552e",
-  "fileSize": 221397,
+  "fileHash": "sha256-e1619be74e73fa371dfab22069a0e7222ccaeea7a7f0ac27f02b58ddf7298159",
+  "fileSize": 222270,
   "apiVersion": 1,
   "authors": [
    "Phisher98,Hexated"
@@ -4622,10 +4622,10 @@
  {
   "internalName": "Kimera",
   "name": "Kimera",
-  "version": 4,
+  "version": 6,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Kimera.cs3",
-  "fileHash": "sha256-cd7da1a74ebcff42eebfaba22c1b3f54100408ead868b787d096dedfdc12dafe",
-  "fileSize": 234515,
+  "fileHash": "sha256-095383aa9fd08d2f92835e337c3134c93d5030961f747e630f8b9f52c3a99d1e",
+  "fileSize": 239623,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4645,10 +4645,10 @@
  {
   "internalName": "KisskhProvider",
   "name": "KisskhProvider",
-  "version": 29,
+  "version": 31,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/KisskhProvider.cs3",
-  "fileHash": "sha256-b1c3b2984d9faa24a31bd480e73665daef586ff6f7fcbdf50815b0490317b19b",
-  "fileSize": 203200,
+  "fileHash": "sha256-9f93020e47d287a8b586aade40f7a7844b4b4b60f95d0b303cf562b822a0b008",
+  "fileSize": 208693,
   "apiVersion": 1,
   "authors": [
    "Phisher98,Hexated,Peerless"
@@ -4669,8 +4669,8 @@
   "name": "LayarKacaProvider",
   "version": 11,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/LayarKacaProvider.cs3",
-  "fileHash": "sha256-f3baf0b0ebf34474162c9284aba2fd0664828d68ef72ad6e1ca1909764758c00",
-  "fileSize": 212391,
+  "fileHash": "sha256-c23c3aa1285944f2d9f06126e151e840643ab248e27583f99ae365cbcfd4be3d",
+  "fileSize": 213110,
   "apiVersion": 1,
   "authors": [
    "Hexated,Phisher98"
@@ -4690,8 +4690,8 @@
   "name": "MassTamilanProvider",
   "version": 10,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MassTamilanProvider.cs3",
-  "fileHash": "sha256-727ab3162ab3589b0190923722001e5914327f11b1260a8a98618bb38c02007d",
-  "fileSize": 179043,
+  "fileHash": "sha256-2e4a91b1921981501cbdc215fbc17263c3b9464bdebc1b2fe9572e808caed7c7",
+  "fileSize": 179920,
   "apiVersion": 1,
   "authors": [
    "Phisher98,LikDev-256"
@@ -4711,8 +4711,8 @@
   "name": "Megakino",
   "version": 7,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Megakino.cs3",
-  "fileHash": "sha256-2ac75b699be397380f872f6d88fe4093a5ab41a09b8f0f4dc24d6b33875d5abd",
-  "fileSize": 181811,
+  "fileHash": "sha256-90bedfe9c484c9f795b6a5e9326bacb70d3f36219feaf60e5ca3fcfb24a3836b",
+  "fileSize": 182805,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4731,8 +4731,8 @@
   "name": "Microtv",
   "version": 4,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Microtv.cs3",
-  "fileHash": "sha256-1259e4ee6b7aa1165049af1fd07c34a12ad68fcecbee913e837594c95c8ac538",
-  "fileSize": 191044,
+  "fileHash": "sha256-4da3222280588da0fecfc31d8b23499b3644428d467f48e5ba66ab28a02005df",
+  "fileSize": 192065,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4750,10 +4750,10 @@
  {
   "internalName": "MovieNestBD",
   "name": "MovieNestBD",
-  "version": 6,
+  "version": 8,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieNestBD.cs3",
-  "fileHash": "sha256-c98e355761d046a1f58d0e41dd9018deb71ab256d3624d724f3c7f36a8de67b9",
-  "fileSize": 279880,
+  "fileHash": "sha256-9329a5d224129b2fd3c77f9da34d89f10def79d135af6c5fc429e81fef71d171",
+  "fileSize": 284539,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4772,10 +4772,10 @@
  {
   "internalName": "Movies4u",
   "name": "Movies4u",
-  "version": 27,
+  "version": 30,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Movies4u.cs3",
-  "fileHash": "sha256-0dc6d2d592910ec4430ac7476e36622c33b65590b7e93013377f5b12788322cd",
-  "fileSize": 281426,
+  "fileHash": "sha256-4e049e154dfbb34a6ec5eab6c1ad03234689b42e4e9eb6dd7426ab89c7732a61",
+  "fileSize": 292437,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4793,10 +4793,10 @@
  {
   "internalName": "MoviesDrive",
   "name": "MoviesDrive",
-  "version": 40,
+  "version": 42,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MoviesDrive.cs3",
-  "fileHash": "sha256-a8ced48af33c917082ecddd8ceb4a6bbaa99ef8fcb9f4f5905ead863a7f42e46",
-  "fileSize": 284941,
+  "fileHash": "sha256-d5ee203851554bdd646a65c75fafc5a63a8168664b153ef9392ba135d517579f",
+  "fileSize": 287252,
   "apiVersion": 1,
   "authors": [
    "megix",
@@ -4817,10 +4817,10 @@
  {
   "internalName": "Moviesmod",
   "name": "Moviesmod",
-  "version": 41,
+  "version": 43,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Moviesmod.cs3",
-  "fileHash": "sha256-8a16881a5fe476197d989fd2f3b8d7c5a0e1ee1845401e12c1f1df0d62ef223e",
-  "fileSize": 296884,
+  "fileHash": "sha256-fd9f4b4bc7605db43d4201cb1779516ed01d589dc169d3c042b9918249ec5087",
+  "fileSize": 299895,
   "apiVersion": 1,
   "authors": [
    "megix",
@@ -4843,8 +4843,8 @@
   "name": "MultiMoviesProvider",
   "version": 59,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MultiMoviesProvider.cs3",
-  "fileHash": "sha256-e52e32124f3961b62ba1e4c75417ec482b70209ecb6f2576220c91560a67ec92",
-  "fileSize": 273969,
+  "fileHash": "sha256-2c996f7dd2b35d44e9d4d4fdf30a8ed0aaabfeeadfb073f71868b9d73806640f",
+  "fileSize": 274659,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4865,8 +4865,8 @@
   "name": "OnePace",
   "version": 26,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OnePace.cs3",
-  "fileHash": "sha256-c4888a41bc0eeaebe6348ce58201592318a91194e5464c1a697f5b4e7faa8ae7",
-  "fileSize": 213464,
+  "fileHash": "sha256-f5d987cc2934568a31c3a373f6810fa239fc6ab81b54f2e78ab5aa07f74dd50d",
+  "fileSize": 214219,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4883,10 +4883,10 @@
  {
   "internalName": "OneTouchTV",
   "name": "OneTouchTV",
-  "version": 9,
+  "version": 11,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/OneTouchTV.cs3",
-  "fileHash": "sha256-8b5ea045bda7399581a2e5d9078f8d7af6416e11701367ced278c6e0b0a0d274",
-  "fileSize": 223086,
+  "fileHash": "sha256-14bc82903cbd25105cf7fc1a3ff1748b1d52faf44002ea19027b132d18d22eb0",
+  "fileSize": 228487,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4906,8 +4906,8 @@
   "name": "Pencurimovie",
   "version": 9,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Pencurimovie.cs3",
-  "fileHash": "sha256-7e3bbf5a40b43a2cbe7e6f6a0a68b7f09f8567edf222772dde72de3bfa61da5f",
-  "fileSize": 177896,
+  "fileHash": "sha256-6086b68e2c35572ffe4be5067a539469c7b2fb49077f1d57f8a9e1f86b9dc7f1",
+  "fileSize": 178748,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4927,8 +4927,8 @@
   "name": "Pinoymoviepedia",
   "version": 6,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Pinoymoviepedia.cs3",
-  "fileHash": "sha256-3114f313bfe858796c92136ff885f0804bd51532c8452a3947a88e59bd717071",
-  "fileSize": 183310,
+  "fileHash": "sha256-9568c48b9419f4f3e6e95b0552c09cf733185ba834189d2eb66dfef326b210c7",
+  "fileSize": 184134,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4948,8 +4948,8 @@
   "name": "Piratexplay",
   "version": 7,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Piratexplay.cs3",
-  "fileHash": "sha256-e6ada6de274c0a90138fd87fb4944152b84a21299cd8286fa145cdf418b756cc",
-  "fileSize": 223670,
+  "fileHash": "sha256-a216446a7197a935f9e4aafd60ffb48594dc972a164d1ff01d03baa46f7e32cd",
+  "fileSize": 224483,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -4970,8 +4970,8 @@
   "name": "Pmsm",
   "version": 11,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Pmsm.cs3",
-  "fileHash": "sha256-ef2eccfb0d62366c58e4e87e70fe183194f035592b8fe70c865363360faf767e",
-  "fileSize": 197894,
+  "fileHash": "sha256-8e1731ab27d5680cb2ea65c592e2e25a2490db57126cfa10fb4344eb125f63d9",
+  "fileSize": 198818,
   "apiVersion": 1,
   "authors": [
    "Phisher98,Duro92"
@@ -4991,8 +4991,8 @@
   "name": "PublicSportsIPTV",
   "version": 6,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/PublicSportsIPTV.cs3",
-  "fileHash": "sha256-fe6666cd3a4f4d04a9f870f3b43d029fa963e559cbec82ec92506c6c07444b73",
-  "fileSize": 186107,
+  "fileHash": "sha256-6633816b0cb6b25af4e01c571112013a1db10df759321e95ac459a1a6b1d9cfc",
+  "fileSize": 186911,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -5011,8 +5011,8 @@
   "name": "QuickIPTV",
   "version": 9,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/QuickIPTV.cs3",
-  "fileHash": "sha256-5f7bb30352e53b87d7737fe9c63b2b2ff038189cbb5ac4bf55f9c178fcca3d42",
-  "fileSize": 185292,
+  "fileHash": "sha256-9617bc7ccd9b4eea5a95aeec0569d377b3311b07c97bd83590bd515c05dade3f",
+  "fileSize": 186144,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -5031,8 +5031,8 @@
   "name": "RingZ",
   "version": 13,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/RingZ.cs3",
-  "fileHash": "sha256-a5a1bbd88facb0d17330d8a21c3d14d7ca2fa0513d9ffc5dfe1b04f39da50215",
-  "fileSize": 190137,
+  "fileHash": "sha256-db389a60dcb66af6edde01fa5ecdbe1f3c4f3c93b1a89d75e603b6354ba27826",
+  "fileSize": 191002,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -5051,10 +5051,10 @@
  {
   "internalName": "ShowBox",
   "name": "ShowBox",
-  "version": 30,
+  "version": 32,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ShowBox.cs3",
-  "fileHash": "sha256-4d05f02bdf4daf524e0c12385fafb0db138a9d1de8d856cb4a4917d984b480f8",
-  "fileSize": 328351,
+  "fileHash": "sha256-4eb9bcff053bc330e8341fa88f0979e12a938e7f84136d642c65943c36d59540",
+  "fileSize": 329377,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -5076,8 +5076,8 @@
   "name": "StreamBoost",
   "version": 5,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamBoost.cs3",
-  "fileHash": "sha256-4815377824ffb7e9a021b88eda7684d035b1f70a238d9328087ad564925a9438",
-  "fileSize": 351445,
+  "fileHash": "sha256-e51d06ee9ff98faa3f5f438ba323a582b33d4fb077c9f4320894b382561ab6a2",
+  "fileSize": 352348,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -5093,10 +5093,10 @@
  {
   "internalName": "StremioAddon",
   "name": "StremioAddon",
-  "version": 22,
+  "version": 24,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioAddon.cs3",
-  "fileHash": "sha256-3b5a31a02162548653b6a2c1da79c079b85f7eb8771be5ee0ae45c97e8ee0b04",
-  "fileSize": 290345,
+  "fileHash": "sha256-ba55b52d0d356320d304b2e6158d79960cbb9aded9f405cc22abb08f4fc461f7",
+  "fileSize": 293123,
   "apiVersion": 1,
   "authors": [
    "Hexated,phisher98,erynith"
@@ -5117,8 +5117,8 @@
   "name": "StremioX",
   "version": 33,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StremioX.cs3",
-  "fileHash": "sha256-7ef2d320af1035de21921026ef5274bede57be1cbbd99a77f30d45f70d25f118",
-  "fileSize": 385517,
+  "fileHash": "sha256-a14c06a5f5440a23ab5ec6c337f1cdbfe7eb6e540c9f6928113bf9df36894f11",
+  "fileSize": 386300,
   "apiVersion": 1,
   "authors": [
    "Hexated,phisher98"
@@ -5136,10 +5136,10 @@
  {
   "internalName": "SuperStream",
   "name": "SuperStream",
-  "version": 60,
+  "version": 62,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/SuperStream.cs3",
-  "fileHash": "sha256-dee656a8dccf3a2b8ab715be1bdebb73f3e6037d59e79f381f52e6c75b134910",
-  "fileSize": 352475,
+  "fileHash": "sha256-295eff4437660b70f78f4f342e625707cd1a260eb7693015ab7769f2c7111cf4",
+  "fileSize": 357133,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -5163,8 +5163,8 @@
   "name": "Toonstream",
   "version": 16,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Toonstream.cs3",
-  "fileHash": "sha256-32a27ecf0aca5a2d6ef7296dcec284afaf44d469bb78b225f775c838a4387e1f",
-  "fileSize": 222943,
+  "fileHash": "sha256-73d094af9200d3a451e86d92f2cd0f6048897f4676a86af2318223b26822e181",
+  "fileSize": 223752,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -5185,10 +5185,10 @@
  {
   "internalName": "TorraStream",
   "name": "TorraStream",
-  "version": 105,
+  "version": 107,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TorraStream.cs3",
-  "fileHash": "sha256-57f51b20793f8eb38182a17e078aa44d622f8e5ff539790cbc5387fa5a6c4fab",
-  "fileSize": 429315,
+  "fileHash": "sha256-b4fcaed8e3792f5a3e39bf59d34c38e683f02e85e981ef4afb3da82a762ec4f8",
+  "fileSize": 430450,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -5209,10 +5209,10 @@
  {
   "internalName": "UHDmoviesProvider",
   "name": "UHDmoviesProvider",
-  "version": 54,
+  "version": 56,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
-  "fileHash": "sha256-80413b3cb1220dcb287bd81ed1d05e733013ff160539eba626e5db3efad4dce5",
-  "fileSize": 279800,
+  "fileHash": "sha256-191660336d32f9c6aa6b53e41a69f0e52c6719f3bc34c7c02d393e9d9149096d",
+  "fileSize": 283390,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -5230,10 +5230,10 @@
  {
   "internalName": "VegaMovies",
   "name": "VegaMovies",
-  "version": 90,
+  "version": 92,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/VegaMovies.cs3",
-  "fileHash": "sha256-275bb00e2e9bdae7e1cb3dcc3ef8e5dfee2b8e08a913a7fbc86fa7e6dacb09da",
-  "fileSize": 302826,
+  "fileHash": "sha256-1cfc2a58283d9c72b917e3f5a3889501a701eb2fcf6ec4eef58e3b0e57f8f70e",
+  "fileSize": 313560,
   "apiVersion": 1,
   "authors": [
    "megix",
@@ -5256,8 +5256,8 @@
   "name": "Vistaar",
   "version": 1,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Vistaar.cs3",
-  "fileHash": "sha256-5bf4b2e18f4dfa60534aee848338f933be997836f8e38e0390d7e48afcea6e50",
-  "fileSize": 240187,
+  "fileHash": "sha256-f582779e1c4f3635b1fc23f0c7e3d9d3654536ed9cec93d822dfaa90085926c8",
+  "fileSize": 241062,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -5276,8 +5276,8 @@
   "name": "WatchParty",
   "version": 5,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/WatchParty.cs3",
-  "fileHash": "sha256-730b35192d130a1607205ec4d15341fb0daf7e8a2b6076b9bafc904797a12b37",
-  "fileSize": 335635,
+  "fileHash": "sha256-2f6ae84aea9d84294f12c48539a6c0dea6aad183ea8e6c7acd16e12194c9a616",
+  "fileSize": 336379,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -5296,8 +5296,8 @@
   "name": "YTS",
   "version": 13,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/YTS.cs3",
-  "fileHash": "sha256-5455336664f1def00e748040affcb75d1d112f1c484f3295d06474468675bcb6",
-  "fileSize": 179379,
+  "fileHash": "sha256-1491b1e443308d08ea8d379e65275b3343e44f02369d2d1de4394b7b302389c9",
+  "fileSize": 180274,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -5315,10 +5315,10 @@
  {
   "internalName": "Zinkmovies",
   "name": "Zinkmovies",
-  "version": 26,
+  "version": 28,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Zinkmovies.cs3",
-  "fileHash": "sha256-5423584ce64c2423b62e6e738d790edfd5d381d112c77df9e3d4c369fdddbac6",
-  "fileSize": 330691,
+  "fileHash": "sha256-a3ed6b363294a15e1bff7cc0c87f39680ebaee960a5038f82b2b5385b93150bd",
+  "fileSize": 336584,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -5338,8 +5338,8 @@
   "name": "Netcinez",
   "version": 6,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Netcinez.cs3",
-  "fileHash": "sha256-61a12057df5602a23ce46a36ce2814992063eec05a8b0c8f7e19c57581448aec",
-  "fileSize": 179118,
+  "fileHash": "sha256-5ec732170bba4bf83b8dbf4957aa85f492509f2c547274532da5c2c20ee584d5",
+  "fileSize": 179953,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
