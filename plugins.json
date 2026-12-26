@@ -581,7 +581,7 @@
   "name": "Cinema Box",
   "version": 2,
   "url": "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/CinemaBox.cs3",
-  "fileSize": 52027,
+  "fileSize": 52210,
   "apiVersion": 1,
   "authors": [
    "mo7AmMeD64"
@@ -2509,10 +2509,10 @@
  {
   "internalName": "CineVoodProvider",
   "name": "CineVoodProvider",
-  "version": 9,
+  "version": 10,
   "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CineVoodProvider.cs3",
-  "fileHash": "sha256-55c38e454ddd436726245f731ba78b0846778002813f2d6a97bdbd40d5bd8462",
-  "fileSize": 120482,
+  "fileHash": "sha256-4b1dd55c29968b1df58fea0c90134b64a8fb921234996c65540befb8245253e7",
+  "fileSize": 123628,
   "apiVersion": 1,
   "authors": [
    "NivinCNC"
@@ -2981,10 +2981,10 @@
  {
   "internalName": "MovieLinkBDProvider",
   "name": "MovieLinkBDProvider",
-  "version": 29,
+  "version": 30,
   "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieLinkBDProvider.cs3",
-  "fileHash": "sha256-0aed7f8078304190bf60d0b41870188230131e1bcce9b4ecb8dfe3983d4fcb64",
-  "fileSize": 64686,
+  "fileHash": "sha256-a160fa55c9e12848527a7f96ce1e39de8bd1c6acf82d80b94d88c5f4340c9c5d",
+  "fileSize": 64843,
   "apiVersion": 1,
   "authors": [
    "NivinCNC"
@@ -3447,10 +3447,10 @@
  {
   "internalName": "Film4K",
   "name": "Film4K",
-  "version": 25,
+  "version": 26,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Film4K.cs3",
-  "fileHash": "sha256-62a60278485f9437287ebbb40acdfa23a32d5c6faab94a4840e78a74e9ccdf9b",
-  "fileSize": 350921,
+  "fileHash": "sha256-c4159129be142aadc380b73b1e3de831be1918b55ff592dd8a4f29b28f4d9d50",
+  "fileSize": 351469,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3573,10 +3573,10 @@
  {
   "internalName": "ToonHub",
   "name": "ToonHub",
-  "version": 13,
+  "version": 14,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonHub.cs3",
-  "fileHash": "sha256-c7cdb8a2075bbb75bb9862afd7000305d676965a280fc67739a4f59e74831b31",
-  "fileSize": 197986,
+  "fileHash": "sha256-7cafcfca191c7abba7fb1b2035d9e3f07121ae9d09d0d6aff6ce4b51f45da458",
+  "fileSize": 292398,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3587,7 +3587,7 @@
    "Anime",
    "Cartoon"
   ],
-  "iconUrl": "https://toonhub4u.co/wp-content/uploads/2024/02/Untitled.png",
+  "iconUrl": "https://toonhub4u.live/wp-content/uploads/2024/02/cropped-cropped-TOONHUB4U-192x192.jpg",
   "description": "ToonHub4u Multi Language",
   "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "status": 1
@@ -3615,10 +3615,10 @@
  {
   "internalName": "Topcartoons",
   "name": "Topcartoons",
-  "version": 6,
+  "version": 7,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Topcartoons.cs3",
-  "fileHash": "sha256-9122302258f7c25c8c470d7c3711847b5390fa94f7b0455ae5dea2a6c93c3e21",
-  "fileSize": 184607,
+  "fileHash": "sha256-4c07680c14a2cd0bdd4872099649b01c799a6ad88d61d5ec60c678c9e619fd65",
+  "fileSize": 187982,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3627,7 +3627,7 @@
   "tvTypes": [
    "Cartoon"
   ],
-  "iconUrl": "https://www.topcartoons.tv/wp-content/uploads/logo.png",
+  "iconUrl": "https://www.topcartoons.tv/img/logo.png",
   "description": "Top Cartoon",
   "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
   "status": 1
@@ -3936,10 +3936,10 @@
  {
   "internalName": "Animenosub",
   "name": "Animenosub",
-  "version": 16,
+  "version": 17,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
-  "fileHash": "sha256-2fccf33ecc36e1f4f8da3cc8e8e3fec494d3195cc01353cc165e45dde9a40f39",
-  "fileSize": 232500,
+  "fileHash": "sha256-f0c3f28961343df5524e11a80b2f1e96ada3a5743eb63553a514d2cc4df3f2f8",
+  "fileSize": 318409,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
