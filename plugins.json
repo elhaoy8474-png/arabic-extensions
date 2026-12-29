@@ -1934,6 +1934,425 @@
   "status": 1
  },
  {
+  "internalName": "AriaOfSorrow",
+  "name": "AriaOfSorrow",
+  "version": 1,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/AriaOfSorrow.cs3",
+  "fileSize": 4511456,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Castlevania%20-%20Aria%20of%20Sorrow%20(USA).png",
+  "description": "Play Aria of Sorrow.",
+  "status": 1
+ },
+ {
+  "internalName": "AvatarAirbender",
+  "name": "AvatarAirbender",
+  "version": 1,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/AvatarAirbender.cs3",
+  "fileSize": 3111325,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Avatar%20-%20The%20Last%20Airbender%20(USA).png",
+  "description": "Play Avatar Airbender.",
+  "status": 1
+ },
+ {
+  "internalName": "Castlevania",
+  "name": "Castlevania",
+  "version": 8,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/Castlevania.cs3",
+  "fileSize": 159336,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Castlevania%20(USA).png",
+  "description": "Play Castlevania.",
+  "status": 1
+ },
+ {
+  "internalName": "Contra",
+  "name": "Contra",
+  "version": 10,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/Contra.cs3",
+  "fileSize": 182275,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Contra%20(USA).png",
+  "description": "Play Contra.",
+  "status": 1
+ },
+ {
+  "internalName": "DesertStrike",
+  "name": "DesertStrike",
+  "version": 1,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/DesertStrike.cs3",
+  "fileSize": 2396453,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Desert%20Strike%20Advance%20(USA).png",
+  "description": "Play Desert Strike.",
+  "status": 1
+ },
+ {
+  "internalName": "Doom",
+  "name": "Doom",
+  "version": 1,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/Doom.cs3",
+  "fileSize": 3276326,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Doom%20%28USA%2C%20Europe%29.png",
+  "description": "Play DOOM.",
+  "status": 1
+ },
+ {
+  "internalName": "FlappyBird",
+  "name": "FlappyBird",
+  "version": 8,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/FlappyBird.cs3",
+  "fileSize": 139482,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/samuelcust/flappy-bird-assets/master/sprites/yellowbird-midflap.png",
+  "description": "Play Flappy Bird.",
+  "status": 1
+ },
+ {
+  "internalName": "Game2048",
+  "name": "Game2048",
+  "version": 1,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/Game2048.cs3",
+  "fileSize": 24226,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/gabrielecirulli/2048/master/meta/apple-touch-icon.png",
+  "description": "Play 2048.",
+  "status": 1
+ },
+ {
+  "internalName": "JackieChan",
+  "name": "JackieChan",
+  "version": 4,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/JackieChan.cs3",
+  "fileSize": 2384148,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Jackie%20Chan%20Adventures%20-%20Legend%20of%20the%20Dark%20Hand%20(USA%2C%20Europe).png",
+  "description": "Play Jackie Chan Adventures.",
+  "status": 1
+ },
+ {
+  "internalName": "LittleMermaid",
+  "name": "LittleMermaid",
+  "version": 1,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/LittleMermaid.cs3",
+  "fileSize": 4475388,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Little%20Mermaid%2C%20The%20-%20Magic%20in%20Two%20Kingdoms%20(USA%2C%20Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+  "description": "Play The Little Mermaid.",
+  "status": 1
+ },
+ {
+  "internalName": "MedalOfHonor",
+  "name": "MedalOfHonor",
+  "version": 1,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/MedalOfHonor.cs3",
+  "fileSize": 8336733,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Medal%20of%20Honor%20-%20Infiltrator%20(USA%2C%20Europe)%20(En%2CFr%2CDe).png",
+  "description": "Play Medal of Honor.",
+  "status": 1
+ },
+ {
+  "internalName": "MetalSlugAdvance",
+  "name": "MetalSlugAdvance",
+  "version": 7,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/MetalSlugAdvance.cs3",
+  "fileSize": 3975971,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Metal%20Slug%20Advance%20(USA).png",
+  "description": "Play Metal Slug.",
+  "status": 1
+ },
+ {
+  "internalName": "MinishCap",
+  "name": "MinishCap",
+  "version": 1,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/MinishCap.cs3",
+  "fileSize": 7732050,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20The%20Minish%20Cap%20(USA).png",
+  "description": "Play The Minish Cap.",
+  "status": 1
+ },
+ {
+  "internalName": "OnePiece",
+  "name": "OnePiece",
+  "version": 16,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/OnePiece.cs3",
+  "fileSize": 2639369,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/One%20Piece%20(USA).png",
+  "description": "Play One Piece.",
+  "status": 1
+ },
+ {
+  "internalName": "Pokemon",
+  "name": "Pokemon",
+  "version": 1,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/Pokemon.cs3",
+  "fileSize": 5460456,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20FireRed%20Version%20(USA%2C%20Europe).png",
+  "description": "Play Pokémon FireRed.",
+  "status": 1
+ },
+ {
+  "internalName": "PrinceOfPersia",
+  "name": "PrinceOfPersia",
+  "version": 10,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/PrinceOfPersia.cs3",
+  "fileSize": 5276231,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Prince%20of%20Persia%20-%20The%20Sands%20of%20Time%20(USA)%20(En%2CFr%2CEs).png",
+  "description": "Play Prince of Persia.",
+  "status": 1
+ },
+ {
+  "internalName": "SeriousSam",
+  "name": "SeriousSam",
+  "version": 4,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/SeriousSam.cs3",
+  "fileSize": 4521782,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Serious%20Sam%20Advance%20(USA)%20(En%2CFr%2CDe).png",
+  "description": "Play Serious Sam.",
+  "status": 1
+ },
+ {
+  "internalName": "SuperMario",
+  "name": "SuperMario",
+  "version": 14,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/SuperMario.cs3",
+  "fileSize": 528621,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20Bros.%20(World).png",
+  "description": "Play Super Mario Bros.",
+  "status": 1
+ },
+ {
+  "internalName": "TekkenAdvance",
+  "name": "TekkenAdvance",
+  "version": 7,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/TekkenAdvance.cs3",
+  "fileSize": 6381028,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Tekken%20Advance%20(USA).png",
+  "description": "Play Tekken.",
+  "status": 1
+ },
+ {
+  "internalName": "TombRaider",
+  "name": "TombRaider",
+  "version": 1,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/TombRaider.cs3",
+  "fileSize": 6711363,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Lara%20Croft%20Tomb%20Raider%20-%20Legend%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+  "description": "Play Tomb Raider.",
+  "status": 1
+ },
+ {
+  "internalName": "Zelda",
+  "name": "Zelda",
+  "version": 8,
+  "url": "https://raw.githubusercontent.com/errorcode26/Ayu-CloudStream-Games/builds/Zelda.cs3",
+  "fileSize": 151849,
+  "apiVersion": 1,
+  "authors": [
+   "errorcode26"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Others"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20(USA).png",
+  "description": "Play The Legend of Zelda.",
+  "status": 1
+ },
+ {
+  "internalName": "BingeCloud",
+  "name": "BingeCloud",
+  "version": 218,
+  "url": "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/builds/BingeCloud.cs3",
+  "fileHash": "sha256-c84564962d2a77ef6896fc54584469eadcf7105ef30a5b1bbfd1d3eb7856df48",
+  "fileSize": 371315,
+  "apiVersion": 1,
+  "authors": [
+   "FLUMMOX"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Movies",
+   "TV Series",
+   "Anime"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/main/BingeCloud/icon.png",
+  "description": "TV Series, Movies, Anime",
+  "status": 1
+ },
+ {
+  "internalName": "Otakutsu",
+  "name": "Otakutsu",
+  "version": 4,
+  "url": "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/builds/Otakutsu.cs3",
+  "fileHash": "sha256-e05583b02423bd3168d472724eca636c3fd14846b2e31440b61b87735b80be4e",
+  "fileSize": 93568,
+  "apiVersion": 1,
+  "authors": [
+   "FLUMMOX"
+  ],
+  "language": "en",
+  "tvTypes": [
+   "Anime",
+   "AnimeMovie"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/FlummoxGamer/FLUMMOX-Repo/main/Otakutsu/icon.png",
+  "description": "Anime streaming from Otakutsu",
+  "status": 1
+ },
+ {
   "internalName": "SyncProvider",
   "name": "Cross-Device Sync",
   "version": 9,
@@ -3584,10 +4003,10 @@
  {
   "internalName": "AnimeSubs",
   "name": "AnimeSubs",
-  "version": 6,
+  "version": 7,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeSubs.cs3",
-  "fileHash": "sha256-f6202b1413fddeb44fa389b7d1e7c0a4493c30fca1839369899e1eb57c2da4fe",
-  "fileSize": 378959,
+  "fileHash": "sha256-ef04a958865f9e9f1f9432d15a07c7e706c297aae8f8e4aa1935b6f4a1a338be",
+  "fileSize": 380774,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
