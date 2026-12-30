@@ -3402,10 +3402,10 @@
  {
   "internalName": "AniVortex",
   "name": "AniVortex",
-  "version": 22,
+  "version": 23,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AniVortex.cs3",
-  "fileHash": "sha256-70d185357da37694833e8265846c39e14526278507fbb388ce13852ba95a6269",
-  "fileSize": 349644,
+  "fileHash": "sha256-7e4678a48f7219c2a73722700ad1e630f2f7580aea97e1304de785c43cb2a4ed",
+  "fileSize": 364924,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3574,10 +3574,10 @@
  {
   "internalName": "ToonHub",
   "name": "ToonHub",
-  "version": 14,
+  "version": 15,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonHub.cs3",
-  "fileHash": "sha256-7cafcfca191c7abba7fb1b2035d9e3f07121ae9d09d0d6aff6ce4b51f45da458",
-  "fileSize": 292398,
+  "fileHash": "sha256-559aba6d96033211ef0d0deac6a31dbc1fe5fb0d291607727e5a8acf1b9608d9",
+  "fileSize": 315770,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3676,10 +3676,10 @@
  {
   "internalName": "AnimeDekhoProvider",
   "name": "AnimeDekhoProvider",
-  "version": 80,
+  "version": 81,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeDekhoProvider.cs3",
-  "fileHash": "sha256-62ab28388fa5c695899329f10444846920d8f0661ebfdf14f01a03092d6dab4d",
-  "fileSize": 360261,
+  "fileHash": "sha256-5a6b8ea36770b6171ad4ae0fb2ac0059e1d31561aa06887a9c320d547daa867b",
+  "fileSize": 398726,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
@@ -3894,10 +3894,10 @@
  {
   "internalName": "Animedubhindi",
   "name": "Animedubhindi",
-  "version": 18,
+  "version": 19,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animedubhindi.cs3",
-  "fileHash": "sha256-17fd1221984b0a1c09fccc3042667c3586792a6563eb3eb8d8d2a093f879c7b4",
-  "fileSize": 277173,
+  "fileHash": "sha256-999dcbb661db05f8e04da96bb8a5b68b87e4a73b98d63c463fb38a7465eb7975",
+  "fileSize": 294397,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
