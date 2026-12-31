@@ -1771,10 +1771,10 @@
  {
   "internalName": "FaselHDX",
   "name": "FaselHDX",
-  "version": 39,
-  "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/FaselHDX-v39.cs3",
-  "fileHash": "sha256-e98e3b6ea407ecd219ad7ca23b613fb84dd0c2de92d2d355a9383428a0f8738c",
-  "fileSize": 34928,
+  "version": 42,
+  "url": "https://raw.githubusercontent.com/med1245/cartoonyrepo/builds/FaselHDX-v42.cs3",
+  "fileHash": "sha256-2cd12c32ae3a6ed16a90428c1c9a629946b1ab207f32592affd583f61a24b348",
+  "fileSize": 38740,
   "apiVersion": 1,
   "authors": [
    "Mehdi Marsaman"
