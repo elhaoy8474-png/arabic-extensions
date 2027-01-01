@@ -4175,10 +4175,10 @@
  {
   "internalName": "Cinefreak",
   "name": "Cinefreak",
-  "version": 47,
+  "version": 48,
   "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinefreak.cs3",
-  "fileHash": "sha256-576270eff60d0a00db0d9521190d4dec95e03b9f3124db10c10fad96aa2a4e33",
-  "fileSize": 445340,
+  "fileHash": "sha256-d0c5e966918f8533906072efa9e4144aaad9c30cc57b34e874b06df105d835cf",
+  "fileSize": 463201,
   "apiVersion": 1,
   "authors": [
    "Phisher98"
