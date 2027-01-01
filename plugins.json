@@ -1422,10 +1422,10 @@
  {
   "internalName": "Witanime",
   "name": "Witanime",
-  "version": 4,
+  "version": 5,
   "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Witanime.cs3",
-  "fileHash": "sha256-eff5c5c9b9fabbbd3935ef4238393ec4619ae1b21d206dd6350cb3faefe43be0",
-  "fileSize": 96200,
+  "fileHash": "sha256-b227dc826054f0eeedfe375226eb2c90c899e7faefe46dd54040ffc3618159a4",
+  "fileSize": 97991,
   "apiVersion": 1,
   "authors": [
    "Abodabodd"
